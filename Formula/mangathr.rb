@@ -1,25 +1,24 @@
 class Mangathr < Formula
-  desc "Terminal utility for downloading manga with support for MangaDex & Cubari"
+  desc "Terminal utility for downloading manga from MangaDex, MangaPlus, KManga & Cubari"
   homepage "https://github.com/browningluke/mangathr"
   url "https://github.com/browningluke/mangathr.git",
-      tag:      "v2.7.0",
-      revision: "f3aab485ad65825a516727c5ae719e166048f044"
+      tag:      "v3.5.0",
+      revision: "a14f76f65c4230b3ff14394905672c893ffa7a11"
   license "MIT"
-  head "https://github.com/browningluke/mangathr.git", branch: "main"
+  head "https://github.com/browningluke/mangathr.git", branch: "v3"
 
   depends_on "git" => :build
   depends_on "go" => :build
   depends_on "make" => :build
 
   def install
-    system "make"
+    system "make", "VERSION=v#{version}"
     bin.install "bin/mangathr"
 
     generate_completions_from_executable(bin/"mangathr", "completion")
   end
 
   test do
-    version_output = shell_output(bin/"mangathr version 2>&1")
-    assert_match "v#{version}", version_output
+    assert_match "v#{version}", shell_output("#{bin}/mangathr --version")
   end
 end
