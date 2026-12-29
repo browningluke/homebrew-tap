@@ -20,7 +20,6 @@ class MangathrAT2 < Formula
   end
 
   test do
-    version_output = shell_output(bin/"mangathr version 2>&1")
-    assert_match "v#{version}", version_output
+    assert_match "v#{version}", shell_output("#{bin}/mangathr version 2>&1")
   end
 end
