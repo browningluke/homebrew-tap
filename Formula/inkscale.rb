@@ -2,8 +2,8 @@ class Inkscale < Formula
   desc "Upscale manga chapters with Real-ESRGAN and encode them as JPEG XL"
   homepage "https://github.com/browningluke/inkscale"
   url "https://github.com/browningluke/inkscale.git",
-      tag:      "v1.1.0",
-      revision: "e3783f4eb42a62ff77758a65d006b1a36ea03ac8"
+      tag:      "v1.2.0",
+      revision: "8c3dec1f0ab9bb2071cabf4644b68fbcde295924"
   license "MIT"
   head "https://github.com/browningluke/inkscale.git", branch: "main"
 
