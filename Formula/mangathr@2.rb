@@ -2,8 +2,8 @@ class MangathrAT2 < Formula
   desc "Terminal utility for downloading manga with support for MangaDex & Cubari"
   homepage "https://github.com/browningluke/mangathr"
   url "https://github.com/browningluke/mangathr.git",
-      tag:      "v2.7.0",
-      revision: "f3aab485ad65825a516727c5ae719e166048f044"
+      tag:      "v2.7.2",
+      revision: "d735e7022b90a5a86dc5ed0c1770083ca9717a81"
   license "MIT"
 
   keg_only :versioned_formula
