@@ -2,8 +2,8 @@ class Mangathr < Formula
   desc "Terminal utility for downloading manga from MangaDex, MangaPlus, KManga & Cubari"
   homepage "https://github.com/browningluke/mangathr"
   url "https://github.com/browningluke/mangathr.git",
-      tag:      "v3.5.1",
-      revision: "c5e884527462c2ce25bc9757b51c5b238de0f734"
+      tag:      "v3.5.2",
+      revision: "3e8733d74e8c83d3ab00fbb19c5f223c103402a1"
   license "MIT"
   head "https://github.com/browningluke/mangathr.git", branch: "v3"
 
